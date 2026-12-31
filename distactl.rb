@@ -5,7 +5,7 @@
 class Distactl < Formula
   desc "A CLI tool for Dista platform"
   homepage "https://github.com/distacartinc/distactl"
-  version "2.3.0"
+  version "2.3.1"
   license "MIT"
 
   depends_on "ghostscript"
@@ -13,8 +13,8 @@ class Distactl < Formula
   depends_on "tesseract"
 
   on_macos do
-    url "https://github.com/distacartinc/distactl-public/releases/download/v2.3.0/distactl-Darwin-all.tar.gz"
-    sha256 "62bbf803af6ec76740d05774a10523fa76d298a94a75888fc3c9e773dfac77a4"
+    url "https://github.com/distacartinc/distactl-public/releases/download/v2.3.1/distactl-Darwin-all.tar.gz"
+    sha256 "342cdc8136b79946055215b7edc46029302ab6ae9d5aae6526ab2f5ec071001b"
 
     def install
       bin.install "distactl"
@@ -32,8 +32,8 @@ class Distactl < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/distacartinc/distactl-public/releases/download/v2.3.0/distactl-Linux-x86_64.tar.gz"
-        sha256 "eaa4a81ec64d304869808800eccbfb322324ac3bb2b6cbb73cf0cbe052e59c80"
+        url "https://github.com/distacartinc/distactl-public/releases/download/v2.3.1/distactl-Linux-x86_64.tar.gz"
+        sha256 "8044e6b0016ba23cf4d0512db371b172032ed4b81ee10c553e771c9f7103a26f"
 
         def install
           bin.install "distactl"
@@ -50,8 +50,8 @@ class Distactl < Formula
     end
     on_arm do
       if !Hardware::CPU.is_64_bit?
-        url "https://github.com/distacartinc/distactl-public/releases/download/v2.3.0/distactl-Linux-armv6.tar.gz"
-        sha256 "68fe5c5aa89639b6d2cef5af35e282993b8fa694ede6ebcf6d4d81d57e27404f"
+        url "https://github.com/distacartinc/distactl-public/releases/download/v2.3.1/distactl-Linux-armv6.tar.gz"
+        sha256 "e850bf1b8a86c881bfdd515a14d83b2da646945cef7b58781cbb2c1c35624828"
 
         def install
           bin.install "distactl"
@@ -68,8 +68,8 @@ class Distactl < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/distacartinc/distactl-public/releases/download/v2.3.0/distactl-Linux-arm64.tar.gz"
-        sha256 "5120d7a07149eebf8e97437f36f4bd5a4a77f3b9a7f3c60f1d421b1bccd1d8dc"
+        url "https://github.com/distacartinc/distactl-public/releases/download/v2.3.1/distactl-Linux-arm64.tar.gz"
+        sha256 "73821f559bd9bdb467d79abe727b157963ff2063b7ac3f2cf1fa6eca844b01be"
 
         def install
           bin.install "distactl"
